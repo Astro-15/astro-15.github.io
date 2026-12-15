@@ -67,21 +67,7 @@ h1 {
   animation: fadeInDown 1s cubic-bezier(.77,0,.18,1.01);
 }
 
-h2 {
-  font-family: "Quicksand", sans-serif;
-  color: #A020F0;
-  margin: 0.5em 0;
-  animation: fadeInDown 1s cubic-bezier(.77,0,.18,1.01);
-}
-
-h3 {
-  font-family: "Quicksand", sans-serif;
-  color: #A020F0;
-  margin: 0.5em 0;
-  animation: fadeInDown 1s cubic-bezier(.77,0,.18,1.01);
-}
-
-h4 {
+h2, h3, h4 {
   font-family: "Quicksand", sans-serif;
   color: #A020F0;
   margin: 0.5em 0;
@@ -165,4 +151,7 @@ a, button, input, label, [role="button"], .clickable {
   border-top: 1px solid #a020f0;
   margin: 2rem 0;
   animation: fadeInDown 1s cubic-bezier(.77,0,.18,1.01);
+  -webkit-box-shadow:0 0 30px #a020f0; 
+  -moz-box-shadow: 0 0 30px #a020f0; 
+  box-shadow:0 0 30px #a020f0;
 }
